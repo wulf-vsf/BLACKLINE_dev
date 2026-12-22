@@ -1,6 +1,6 @@
 {
   "title": "COLD ENTRY mission",
-  "now": "Trin 2: bygger havn og varehuse",
+  "now": "Trin 2 klar til test. Næste: briefing",
   "steps": [
     {
       "name": "Grov bane",
@@ -8,7 +8,7 @@
     },
     {
       "name": "Havn og varehuse",
-      "done": false
+      "done": true
     },
     {
       "name": "Briefing og tavle",
