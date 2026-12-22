@@ -1,9 +1,10 @@
 {
-  "title": "Mission 1: Havnen",
-  "now": "Bygger fjendernes patruljer",
+  "title": "Co-op: mission, healing",
+  "now": "Bygger makkerhjælp og healing",
   "steps": [
-    { "name": "Spillerstyring", "done": true },
-    { "name": "Fjende-AI", "done": false },
-    { "name": "Test", "done": false }
+    { "name": "Fælles mission", "done": true },
+    { "name": "Hjælp og healing", "done": false },
+    { "name": "Vest og hjelm", "done": false },
+    { "name": "Rygsæk og våben", "done": false }
   ]
 }
