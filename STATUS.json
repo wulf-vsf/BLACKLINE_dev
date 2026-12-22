@@ -1,6 +1,6 @@
 {
   "title": "COLD ENTRY mission",
-  "now": "Trin 6: beviser og flugt med gummibåd",
+  "now": "Klar til test. Næste: tilfældige steder",
   "steps": [
     {
       "name": "Grov bane",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Beviser og flugt 1",
-      "done": false
+      "done": true
     },
     {
       "name": "Tilfældige steder",
