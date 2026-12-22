@@ -1,6 +1,6 @@
 {
   "title": "COLD ENTRY mission",
-  "now": "Bygger Northern Crown og riffelvagter",
+  "now": "Northern Crown klar til test i spillet",
   "steps": [
     {
       "name": "Grov bane",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Northern Crown",
-      "done": false
+      "done": true
     },
     {
       "name": "Beviser og flugt 1",
