@@ -1,6 +1,6 @@
 {
   "title": "COLD ENTRY mission",
-  "now": "Bygger tilfældige steder på banen",
+  "now": "Trin 7 klar til test. Næste: intro, stemmer",
   "steps": [
     {
       "name": "Grov bane",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Tilfældige steder",
-      "done": false
+      "done": true
     },
     {
       "name": "Intro og stemmer",
