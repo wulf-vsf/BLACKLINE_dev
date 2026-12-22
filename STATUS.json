@@ -1,10 +1,10 @@
 {
   "title": "COLD ENTRY mission",
-  "now": "Klar: gå banen og bedøm størrelsen",
+  "now": "Vælg bane i lobbyen, ét program at åbne",
   "steps": [
     {
       "name": "Grov bane",
-      "done": false
+      "done": true
     },
     {
       "name": "Havn og varehuse",
