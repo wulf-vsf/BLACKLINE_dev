@@ -1,10 +1,13 @@
 {
-  "title": "Co-op: mission, healing",
-  "now": "Bygger makkerhjælp og healing",
+  "title": "COLD ENTRY mission",
+  "now": "Containerområde bygget, venter på valg",
   "steps": [
-    { "name": "Fælles mission", "done": true },
-    { "name": "Hjælp og healing", "done": false },
-    { "name": "Vest og hjelm", "done": false },
-    { "name": "Rygsæk og våben", "done": false }
+    {"name": "Missionsplan", "done": true},
+    {"name": "Victors valg", "done": false},
+    {"name": "Havnens bane", "done": true},
+    {"name": "HELIX-området", "done": false},
+    {"name": "Lyd og stemning", "done": false},
+    {"name": "Co-op test", "done": false},
+    {"name": "Samling i main", "done": false}
   ]
 }
