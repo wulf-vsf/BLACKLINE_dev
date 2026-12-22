@@ -1,6 +1,6 @@
 {
   "title": "COLD ENTRY mission",
-  "now": "Trin 4: vagter og patruljer i havnen",
+  "now": "Trin 4 klar til test i Play BLACKLINE",
   "steps": [
     {
       "name": "Grov bane",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Vagter og patruljer",
-      "done": false
+      "done": true
     },
     {
       "name": "Northern Crown",
