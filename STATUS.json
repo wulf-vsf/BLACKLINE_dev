@@ -1,6 +1,6 @@
 {
   "title": "COLD ENTRY mission",
-  "now": "Bygger flugt med lastbil og helikopter",
+  "now": "Prøv flugterne. Stemmer venter på dit ja",
   "steps": [
     {
       "name": "Grov bane",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Flugt 2 og 3",
-      "done": false
+      "done": true
     },
     {
       "name": "Test og finish",
