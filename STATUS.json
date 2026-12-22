@@ -1,13 +1,46 @@
 {
   "title": "COLD ENTRY mission",
-  "now": "Containerområde bygget, venter på valg",
+  "now": "Plan klar, venter på at PC'en tændes",
   "steps": [
-    {"name": "Missionsplan", "done": true},
-    {"name": "Victors valg", "done": false},
-    {"name": "Havnens bane", "done": true},
-    {"name": "HELIX-området", "done": false},
-    {"name": "Lyd og stemning", "done": false},
-    {"name": "Co-op test", "done": false},
-    {"name": "Samling i main", "done": false}
+    {
+      "name": "Grov bane",
+      "done": false
+    },
+    {
+      "name": "Havn og varehuse",
+      "done": false
+    },
+    {
+      "name": "Briefing og tavle",
+      "done": false
+    },
+    {
+      "name": "Vagter og patruljer",
+      "done": false
+    },
+    {
+      "name": "Northern Crown",
+      "done": false
+    },
+    {
+      "name": "Beviser og flugt 1",
+      "done": false
+    },
+    {
+      "name": "Tilfældige steder",
+      "done": false
+    },
+    {
+      "name": "Intro og stemmer",
+      "done": false
+    },
+    {
+      "name": "Flugt 2 og 3",
+      "done": false
+    },
+    {
+      "name": "Test og finish",
+      "done": false
+    }
   ]
 }
