@@ -1,6 +1,6 @@
 {
   "title": "COLD ENTRY mission",
-  "now": "Prøv flugterne. Stemmer venter på dit ja",
+  "now": "Klar til test: hold, stemmer og flugter",
   "steps": [
     {
       "name": "Grov bane",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Intro og stemmer",
-      "done": false
+      "done": true
     },
     {
       "name": "Flugt 2 og 3",
