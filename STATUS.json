@@ -1,6 +1,6 @@
 {
   "title": "COLD ENTRY mission",
-  "now": "Gør Fenris Squad-figurerne klar til spillet",
+  "now": "Giver menuer og HUD stilen fra billederne",
   "steps": [
     {
       "name": "Grov bane",
