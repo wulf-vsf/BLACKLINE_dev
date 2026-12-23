@@ -1,12 +1,12 @@
 {
   "title": "Fenris Squad i 3D",
-  "now": "Ciphers hår under hjelmen",
+  "now": "Venter på 3D-siden til jakker og veste",
   "steps": [
     { "name": "Wardens hoved", "done": true },
     { "name": "Wardens hjelm", "done": true },
     { "name": "Billeder af de tre", "done": true },
     { "name": "Hoveder til de tre", "done": true },
-    { "name": "Hjelme til de tre", "done": false },
+    { "name": "Hjelme til de tre", "done": true },
     { "name": "Jakker og bukser", "done": false },
     { "name": "Veste", "done": false },
     { "name": "Alle fire i spillet", "done": false }
