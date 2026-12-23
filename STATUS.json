@@ -1,11 +1,11 @@
 {
   "title": "Fenris Squad i 3D",
-  "now": "Hoveder til Tide, Patch og Cipher",
+  "now": "Ciphers hår under hjelmen",
   "steps": [
     { "name": "Wardens hoved", "done": true },
     { "name": "Wardens hjelm", "done": true },
     { "name": "Billeder af de tre", "done": true },
-    { "name": "Hoveder til de tre", "done": false },
+    { "name": "Hoveder til de tre", "done": true },
     { "name": "Hjelme til de tre", "done": false },
     { "name": "Jakker og bukser", "done": false },
     { "name": "Veste", "done": false },
