@@ -1,13 +1,13 @@
 {
   "title": "COLD ENTRY grafik",
-  "now": "Northern Crown er tegnet, venter på byg",
+  "now": "Porten, hegnet og udsigten forberedes",
   "steps": [
     { "name": "Jord i havnen", "done": true },
     { "name": "Containerpladsen", "done": true },
     { "name": "Kajen og kraner", "done": true },
     { "name": "Fire Warehouses", "done": true },
     { "name": "Kontor og værksted", "done": true },
-    { "name": "Northern Crown", "done": false },
+    { "name": "Northern Crown", "done": true },
     { "name": "Port, hegn, udsigt", "done": false },
     { "name": "Regn", "done": false },
     { "name": "Sidste tjek", "done": false }
