@@ -1,6 +1,6 @@
 {
   "title": "COLD ENTRY grafik",
-  "now": "Porten, hegnet og udsigten forberedes",
+  "now": "Færdig. Næste: se billederne og sig ja",
   "steps": [
     { "name": "Jord i havnen", "done": true },
     { "name": "Containerpladsen", "done": true },
@@ -8,8 +8,8 @@
     { "name": "Fire Warehouses", "done": true },
     { "name": "Kontor og værksted", "done": true },
     { "name": "Northern Crown", "done": true },
-    { "name": "Port, hegn, udsigt", "done": false },
-    { "name": "Regn", "done": false },
-    { "name": "Sidste tjek", "done": false }
+    { "name": "Port, hegn, udsigt", "done": true },
+    { "name": "Regn", "done": true },
+    { "name": "Sidste tjek", "done": true }
   ]
 }
