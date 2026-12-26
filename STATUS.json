@@ -1,13 +1,13 @@
 {
   "title": "Ny lobby: våbenkammer",
-  "now": "Bygger modeller og materialer",
+  "now": "Færdig. Næste: prøv lobbyen i spillet",
   "steps": [
     { "name": "Læs design", "done": true },
-    { "name": "Modeller", "done": false },
-    { "name": "Rum og lys", "done": false },
-    { "name": "Isblå menu", "done": false },
-    { "name": "Test og billeder", "done": false },
-    { "name": "Gennemgang", "done": false },
-    { "name": "Klar til at spille", "done": false }
+    { "name": "Modeller", "done": true },
+    { "name": "Rum og lys", "done": true },
+    { "name": "Isblå menu", "done": true },
+    { "name": "Test og billeder", "done": true },
+    { "name": "Gennemgang", "done": true },
+    { "name": "Klar til at spille", "done": true }
   ]
 }
