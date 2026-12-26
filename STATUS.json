@@ -1,13 +1,14 @@
 {
   "title": "COLD ENTRY grafik",
-  "now": "Billederne er klar og venter på en dom",
+  "now": "Containerpladsen er klar, se billederne",
   "steps": [
     { "name": "Grafikprøve", "done": true },
     { "name": "Rettelser", "done": true },
     { "name": "Ny jord i havnen", "done": true },
+    { "name": "Containerpladsen", "done": true },
     { "name": "Test og billeder", "done": true },
     { "name": "Dom over stilen", "done": false },
     { "name": "Haller og kraner", "done": false },
-    { "name": "Fyld i hele havnen", "done": false }
+    { "name": "Biler og kontor", "done": false }
   ]
 }
