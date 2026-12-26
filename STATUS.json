@@ -1,15 +1,13 @@
 {
-  "title": "Fenris Squad i 3D",
-  "now": "Alle fire er i spillet, klar til at se",
+  "title": "Ny lobby: våbenkammer",
+  "now": "Bygger modeller og materialer",
   "steps": [
-    { "name": "Wardens hoved", "done": true },
-    { "name": "Wardens hjelm", "done": true },
-    { "name": "Billeder af de tre", "done": true },
-    { "name": "Hoveder til de tre", "done": true },
-    { "name": "Hjelme til de tre", "done": true },
-    { "name": "Jakker og bukser", "done": true },
-    { "name": "Veste", "done": true },
-    { "name": "Alle fire i spillet", "done": true },
-    { "name": "Skarpere tøj", "done": false }
+    { "name": "Læs design", "done": true },
+    { "name": "Modeller", "done": false },
+    { "name": "Rum og lys", "done": false },
+    { "name": "Isblå menu", "done": false },
+    { "name": "Test og billeder", "done": false },
+    { "name": "Gennemgang", "done": false },
+    { "name": "Klar til at spille", "done": false }
   ]
 }
