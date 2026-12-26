@@ -1,14 +1,15 @@
 {
   "title": "COLD ENTRY grafik",
-  "now": "Containerpladsen er klar, se billederne",
+  "now": "Haller, kontor og værksted er klar",
   "steps": [
-    { "name": "Grafikprøve", "done": true },
-    { "name": "Rettelser", "done": true },
-    { "name": "Ny jord i havnen", "done": true },
+    { "name": "Jord i havnen", "done": true },
     { "name": "Containerpladsen", "done": true },
-    { "name": "Test og billeder", "done": true },
-    { "name": "Dom over stilen", "done": false },
-    { "name": "Haller og kraner", "done": false },
-    { "name": "Biler og kontor", "done": false }
+    { "name": "Kajen og kraner", "done": true },
+    { "name": "Fire Warehouses", "done": true },
+    { "name": "Kontor og værksted", "done": true },
+    { "name": "Northern Crown", "done": false },
+    { "name": "Port, hegn, udsigt", "done": false },
+    { "name": "Regn", "done": false },
+    { "name": "Sidste tjek", "done": false }
   ]
 }
