@@ -1,14 +1,14 @@
 {
-  "title": "Outfits til heltene",
-  "now": "Outfits klar. Venter på dit ja til spillet",
+  "title": "BLACKLINE",
+  "now": "Venter på dit ja til outfits og våbenmodeller",
   "steps": [
-    { "name": "Forslag til alle", "done": true },
-    { "name": "Hente modeller", "done": true },
-    { "name": "Lave jakker", "done": false },
-    { "name": "Wardens outfit", "done": true },
-    { "name": "Tides outfit", "done": true },
-    { "name": "Patchs outfit", "done": true },
-    { "name": "Ciphers outfit", "done": true },
-    { "name": "Ind i spillet", "done": false }
+    { "name": "Talende ping", "done": true },
+    { "name": "Animationer trin 1", "done": true },
+    { "name": "Containerlogoer", "done": true },
+    { "name": "Tilbehør til våben", "done": true },
+    { "name": "Sorte våben", "done": true },
+    { "name": "Nye outfits", "done": false },
+    { "name": "Fem nye våben", "done": false },
+    { "name": "Din test", "done": false }
   ]
 }
