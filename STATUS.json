@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "HK416, M16A4 og FAMAS er klar til test",
+  "now": "HK416, M16A4 og FAMAS er i spillet",
   "steps": [
     {
       "name": "Talende ping",
@@ -27,7 +27,7 @@
       "done": false
     },
     {
-      "name": "Nye våben: 1 af 5",
+      "name": "Nye våben: 3 af 5",
       "done": false
     },
     {
