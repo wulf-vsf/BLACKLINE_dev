@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "Remington 870 færdig. Bygger TRG-42",
+  "now": "Alle fem nye våben er i spillet",
   "steps": [
     {
       "name": "Talende ping",
@@ -27,8 +27,8 @@
       "done": false
     },
     {
-      "name": "Nye våben: 4 af 5",
-      "done": false
+      "name": "Nye våben: 5 af 5",
+      "done": true
     },
     {
       "name": "Lyd og stemmer",
