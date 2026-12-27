@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "Bygger Remington 870 til spillet",
+  "now": "Remington 870 færdig. Bygger TRG-42",
   "steps": [
     {
       "name": "Talende ping",
@@ -27,7 +27,7 @@
       "done": false
     },
     {
-      "name": "Nye våben: 3 af 5",
+      "name": "Nye våben: 4 af 5",
       "done": false
     },
     {
