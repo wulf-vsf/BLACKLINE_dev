@@ -1,15 +1,14 @@
 {
-  "title": "COLD ENTRY grafik",
-  "now": "Færdig. Næste: se billederne og sig ja",
+  "title": "Outfits til heltene",
+  "now": "Forslag klar. Venter på dit ja",
   "steps": [
-    { "name": "Jord i havnen", "done": true },
-    { "name": "Containerpladsen", "done": true },
-    { "name": "Kajen og kraner", "done": true },
-    { "name": "Fire Warehouses", "done": true },
-    { "name": "Kontor og værksted", "done": true },
-    { "name": "Northern Crown", "done": true },
-    { "name": "Port, hegn, udsigt", "done": true },
-    { "name": "Regn", "done": true },
-    { "name": "Sidste tjek", "done": true }
+    { "name": "Forslag til alle", "done": true },
+    { "name": "Hente modeller", "done": false },
+    { "name": "Lave jakker", "done": false },
+    { "name": "Wardens outfit", "done": false },
+    { "name": "Tides outfit", "done": false },
+    { "name": "Patchs outfit", "done": false },
+    { "name": "Ciphers outfit", "done": false },
+    { "name": "Ind i spillet", "done": false }
   ]
 }
