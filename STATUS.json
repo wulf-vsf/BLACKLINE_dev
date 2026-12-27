@@ -1,14 +1,14 @@
 {
   "title": "Outfits til heltene",
-  "now": "Forslag klar. Venter på dit ja",
+  "now": "Outfits klar. Venter på dit ja til spillet",
   "steps": [
     { "name": "Forslag til alle", "done": true },
-    { "name": "Hente modeller", "done": false },
+    { "name": "Hente modeller", "done": true },
     { "name": "Lave jakker", "done": false },
-    { "name": "Wardens outfit", "done": false },
-    { "name": "Tides outfit", "done": false },
-    { "name": "Patchs outfit", "done": false },
-    { "name": "Ciphers outfit", "done": false },
+    { "name": "Wardens outfit", "done": true },
+    { "name": "Tides outfit", "done": true },
+    { "name": "Patchs outfit", "done": true },
+    { "name": "Ciphers outfit", "done": true },
     { "name": "Ind i spillet", "done": false }
   ]
 }
