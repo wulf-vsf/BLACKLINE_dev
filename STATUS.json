@@ -1,14 +1,38 @@
 {
   "title": "BLACKLINE",
-  "now": "Bygger HK416 til spillet",
+  "now": "HK416 færdig. Bygger M16A4 og FAMAS",
   "steps": [
-    { "name": "Talende ping", "done": true },
-    { "name": "Animationer trin 1", "done": true },
-    { "name": "Containerlogoer", "done": true },
-    { "name": "Tilbehør til våben", "done": true },
-    { "name": "Sorte våben", "done": true },
-    { "name": "Nye outfits", "done": false },
-    { "name": "Fem nye våben", "done": false },
-    { "name": "Din test", "done": false }
+    {
+      "name": "Talende ping",
+      "done": true
+    },
+    {
+      "name": "Animationer trin 1",
+      "done": true
+    },
+    {
+      "name": "Containerlogoer",
+      "done": true
+    },
+    {
+      "name": "Tilbehør til våben",
+      "done": true
+    },
+    {
+      "name": "Sorte våben",
+      "done": true
+    },
+    {
+      "name": "Nye outfits",
+      "done": false
+    },
+    {
+      "name": "Nye våben: 1 af 5",
+      "done": false
+    },
+    {
+      "name": "Din test",
+      "done": false
+    }
   ]
 }
