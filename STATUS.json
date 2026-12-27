@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "Alle fem nye våben er i spillet",
+  "now": "Flere vagter og civile på vej til havnen",
   "steps": [
     {
       "name": "Talende ping",
@@ -32,6 +32,10 @@
     },
     {
       "name": "Lyd og stemmer",
+      "done": false
+    },
+    {
+      "name": "Flere folk i havnen",
       "done": false
     },
     {
