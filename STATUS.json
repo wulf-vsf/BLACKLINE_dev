@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "TRG-42 rettet i co-op. Klar til din test",
+  "now": "Prøv vores egen M4 mod den importerede",
   "steps": [
     {
       "name": "Talende ping",
@@ -15,7 +15,7 @@
       "done": true
     },
     {
-      "name": "Sorte våben",
+      "name": "Egen M4 til test",
       "done": true
     },
     {
