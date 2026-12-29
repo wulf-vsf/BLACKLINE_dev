@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "Nyt tilbehør er klar til din test",
+  "now": "Tester de pænere biler i co-op",
   "steps": [
     {
       "name": "Talende ping",
@@ -8,10 +8,6 @@
     },
     {
       "name": "Animationer trin 1",
-      "done": true
-    },
-    {
-      "name": "Containerlogoer",
       "done": true
     },
     {
@@ -37,6 +33,10 @@
     {
       "name": "Flere folk i havnen",
       "done": true
+    },
+    {
+      "name": "Pænere biler i havn",
+      "done": false
     },
     {
       "name": "Din test",
