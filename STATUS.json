@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "Helikopteren er rettet, nu fjendestemmer",
+  "now": "Fjendestemmer er inde, nu en TRG-42-fejl",
   "steps": [
     {
       "name": "Talende ping",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Lyd og stemmer",
-      "done": false
+      "done": true
     },
     {
       "name": "Flere folk i havnen",
