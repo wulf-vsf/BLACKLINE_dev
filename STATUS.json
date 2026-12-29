@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "Tester de pænere biler i co-op",
+  "now": "Pænere biler er klar til din test",
   "steps": [
     {
       "name": "Talende ping",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Pænere biler i havn",
-      "done": false
+      "done": true
     },
     {
       "name": "Din test",
