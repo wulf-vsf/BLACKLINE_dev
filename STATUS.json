@@ -1,42 +1,34 @@
 {
   "title": "BLACKLINE",
-  "now": "Se vores nye M4A1 og AK-47",
+  "now": "Tester 11 nye våben og retter helte",
   "steps": [
-    {
-      "name": "Talende ping",
-      "done": true
-    },
-    {
-      "name": "Animationer trin 1",
-      "done": true
-    },
-    {
-      "name": "Tilbehør til våben",
-      "done": true
-    },
     {
       "name": "Egen M4A1 og AK-47",
       "done": true
     },
     {
-      "name": "Nye outfits",
+      "name": "11 våben bygget",
+      "done": true
+    },
+    {
+      "name": "Test våben i co-op",
       "done": false
     },
     {
-      "name": "Nye våben: 5 af 5",
+      "name": "Våben ind i spillet",
+      "done": false
+    },
+    {
+      "name": "Tide, Patch, Cipher",
       "done": true
     },
     {
-      "name": "Lyd og stemmer",
-      "done": true
+      "name": "Ret fejl på helte",
+      "done": false
     },
     {
-      "name": "Flere folk i havnen",
-      "done": true
-    },
-    {
-      "name": "Pænere biler i havn",
-      "done": true
+      "name": "Garderobe",
+      "done": false
     },
     {
       "name": "Din test",
