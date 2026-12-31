@@ -1,12 +1,12 @@
 {
   "title": "Co-op fejl rettes",
-  "now": "Bygger main efter fletningen",
+  "now": "Klar til at du prøver co-op",
   "steps": [
     {"name": "Find årsager", "done": true},
     {"name": "Skriv rettelser", "done": true},
     {"name": "Byg spillet", "done": true},
     {"name": "Gennemsyn", "done": true},
     {"name": "Test dårlig linje", "done": true},
-    {"name": "Ind i main", "done": false}
+    {"name": "Ind i main", "done": true}
   ]
 }
