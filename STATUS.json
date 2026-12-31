@@ -1,42 +1,13 @@
 {
-  "title": "BLACKLINE",
-  "now": "Alt er inde i spillet. Klar til din test",
+  "title": "Din egen figur",
+  "now": "Sidste co-op-test, så billeder til dig",
   "steps": [
-    {
-      "name": "Eget tilbehør",
-      "done": true
-    },
-    {
-      "name": "Co-op-fejl rettet",
-      "done": true
-    },
-    {
-      "name": "Optimering trin 1",
-      "done": true
-    },
-    {
-      "name": "Garderobe bygget",
-      "done": true
-    },
-    {
-      "name": "20 våben bygget",
-      "done": true
-    },
-    {
-      "name": "Egne ting til havnen",
-      "done": true
-    },
-    {
-      "name": "Dine svar",
-      "done": true
-    },
-    {
-      "name": "Alt ind i spillet",
-      "done": true
-    },
-    {
-      "name": "Din test",
-      "done": false
-    }
+    {"name": "Forslag til menu", "done": true},
+    {"name": "Ansigter til spillet", "done": true},
+    {"name": "Menuen bygget", "done": true},
+    {"name": "Fart målt", "done": true},
+    {"name": "Lobby og co-op", "done": false},
+    {"name": "Billeder til dig", "done": false},
+    {"name": "Dit ja", "done": false}
   ]
 }
