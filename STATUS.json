@@ -1,38 +1,12 @@
 {
-  "title": "BLACKLINE",
-  "now": "Alle våben er klar, helte rettes nu",
+  "title": "Co-op fejl rettes",
+  "now": "Årsager fundet, rettelser skrives",
   "steps": [
-    {
-      "name": "Egen M4A1 og AK-47",
-      "done": true
-    },
-    {
-      "name": "11 våben bygget",
-      "done": true
-    },
-    {
-      "name": "Test våben i co-op",
-      "done": true
-    },
-    {
-      "name": "Våben ind i spillet",
-      "done": true
-    },
-    {
-      "name": "Tide, Patch, Cipher",
-      "done": true
-    },
-    {
-      "name": "Ret fejl på helte",
-      "done": false
-    },
-    {
-      "name": "Garderobe",
-      "done": false
-    },
-    {
-      "name": "Din test",
-      "done": false
-    }
+    {"name": "Find årsager", "done": true},
+    {"name": "Skriv rettelser", "done": false},
+    {"name": "Byg spillet", "done": false},
+    {"name": "Test dårlig linje", "done": false},
+    {"name": "Gennemsyn", "done": false},
+    {"name": "Ind i main", "done": false}
   ]
 }
