@@ -1,12 +1,12 @@
 {
   "title": "Co-op fejl rettes",
-  "now": "Årsager fundet, rettelser skrives",
+  "now": "Tester mange gange på dårlig linje",
   "steps": [
     {"name": "Find årsager", "done": true},
-    {"name": "Skriv rettelser", "done": false},
-    {"name": "Byg spillet", "done": false},
+    {"name": "Skriv rettelser", "done": true},
+    {"name": "Byg spillet", "done": true},
+    {"name": "Gennemsyn", "done": true},
     {"name": "Test dårlig linje", "done": false},
-    {"name": "Gennemsyn", "done": false},
     {"name": "Ind i main", "done": false}
   ]
 }
