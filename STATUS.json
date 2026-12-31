@@ -1,13 +1,13 @@
 {
   "title": "Din egen figur",
-  "now": "Sidste co-op-test, så billeder til dig",
+  "now": "Se billederne og sig til, om det er ja",
   "steps": [
     {"name": "Forslag til menu", "done": true},
     {"name": "Ansigter til spillet", "done": true},
     {"name": "Menuen bygget", "done": true},
     {"name": "Fart målt", "done": true},
-    {"name": "Lobby og co-op", "done": false},
-    {"name": "Billeder til dig", "done": false},
+    {"name": "Lobby og co-op", "done": true},
+    {"name": "Billeder til dig", "done": true},
     {"name": "Dit ja", "done": false}
   ]
 }
