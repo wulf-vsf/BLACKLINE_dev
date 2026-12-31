@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "20 våben er inde. Næste: ting til havnen",
+  "now": "Alt er inde i spillet. Klar til din test",
   "steps": [
     {
       "name": "Eget tilbehør",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Alt ind i spillet",
-      "done": false
+      "done": true
     },
     {
       "name": "Din test",
