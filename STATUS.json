@@ -1,13 +1,46 @@
 {
-  "title": "Din egen figur",
-  "now": "Se billederne og sig til, om det er ja",
+  "title": "BLACKLINE",
+  "now": "Gør COLD ENTRY helt færdig",
   "steps": [
-    {"name": "Forslag til menu", "done": true},
-    {"name": "Ansigter til spillet", "done": true},
-    {"name": "Menuen bygget", "done": true},
-    {"name": "Fart målt", "done": true},
-    {"name": "Lobby og co-op", "done": true},
-    {"name": "Billeder til dig", "done": true},
-    {"name": "Dit ja", "done": false}
+    {
+      "name": "Garderobe",
+      "done": true
+    },
+    {
+      "name": "33 våben",
+      "done": true
+    },
+    {
+      "name": "Egne ting på havnen",
+      "done": true
+    },
+    {
+      "name": "Din egen figur",
+      "done": false
+    },
+    {
+      "name": "Vagter og civile",
+      "done": false
+    },
+    {
+      "name": "Film i COLD ENTRY",
+      "done": false
+    },
+    {
+      "name": "Sidste 8 ansigter",
+      "done": false
+    },
+    {
+      "name": "Test af COLD ENTRY",
+      "done": false
+    },
+    {
+      "name": "Ting til mission 2",
+      "done": false
+    },
+    {
+      "name": "Vagter og dyr til M2",
+      "done": false
+    }
   ]
 }
