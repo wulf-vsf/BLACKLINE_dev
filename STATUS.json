@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "Venter på dine svar i chatten",
+  "now": "20 våben er inde. Næste: ting til havnen",
   "steps": [
     {
       "name": "Eget tilbehør",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Dine svar",
-      "done": false
+      "done": true
     },
     {
       "name": "Alt ind i spillet",
