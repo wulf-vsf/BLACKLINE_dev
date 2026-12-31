@@ -1,12 +1,12 @@
 {
   "title": "20 nye våben",
-  "now": "Prøver våbnene med to spillere",
+  "now": "Venter på dit ja til de 20 våben",
   "steps": [
     {"name": "Byg 20 modeller", "done": true},
     {"name": "Skriv ind i koden", "done": true},
     {"name": "Lyde og ikoner", "done": true},
     {"name": "Gennemse koden", "done": true},
-    {"name": "Byg og prøv", "done": false},
-    {"name": "Billeder til dig", "done": false}
+    {"name": "Byg og prøv", "done": true},
+    {"name": "Billeder til dig", "done": true}
   ]
 }
