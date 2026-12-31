@@ -1,12 +1,12 @@
 {
-  "title": "Co-op fejl rettes",
-  "now": "Klar til at du prøver co-op",
+  "title": "20 nye våben",
+  "now": "Venter på at bygge spillet",
   "steps": [
-    {"name": "Find årsager", "done": true},
-    {"name": "Skriv rettelser", "done": true},
-    {"name": "Byg spillet", "done": true},
-    {"name": "Gennemsyn", "done": true},
-    {"name": "Test dårlig linje", "done": true},
-    {"name": "Ind i main", "done": true}
+    {"name": "Byg 20 modeller", "done": true},
+    {"name": "Skriv ind i koden", "done": true},
+    {"name": "Lyde og ikoner", "done": true},
+    {"name": "Gennemse koden", "done": false},
+    {"name": "Byg og prøv", "done": false},
+    {"name": "Billeder til dig", "done": false}
   ]
 }
