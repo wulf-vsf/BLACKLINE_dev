@@ -3,11 +3,7 @@
   "now": "Lys i COLD ENTRY tjekkes, venter på PC'en",
   "steps": [
     {
-      "name": "Garderobe",
-      "done": true
-    },
-    {
-      "name": "Din egen figur",
+      "name": "Figur og garderobe",
       "done": true
     },
     {
@@ -31,6 +27,10 @@
       "done": true
     },
     {
+      "name": "Vagter til mission 2",
+      "done": true
+    },
+    {
       "name": "Test af COLD ENTRY",
       "done": false
     },
@@ -39,7 +39,7 @@
       "done": false
     },
     {
-      "name": "Vagter og dyr til M2",
+      "name": "Dyr og byfolk til M2",
       "done": false
     }
   ]
