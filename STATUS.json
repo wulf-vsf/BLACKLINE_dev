@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "Bygger den nye indstillingsmenu",
+  "now": "COLD ENTRY er klar til at blive testet",
   "steps": [
     {
       "name": "Garderobe",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Indstillinger",
-      "done": false
+      "done": true
     },
     {
       "name": "Test af COLD ENTRY",
