@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "De sidste ansigter ind i spillet",
+  "now": "Flere indstillinger i menuen",
   "steps": [
     {
       "name": "Garderobe",
@@ -24,7 +24,7 @@
     },
     {
       "name": "Sidste 8 ansigter",
-      "done": false
+      "done": true
     },
     {
       "name": "Indstillinger",
