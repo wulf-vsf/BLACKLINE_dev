@@ -1,6 +1,6 @@
 {
   "title": "BLACKLINE",
-  "now": "Skibe, vagter og ansigter ind i spillet",
+  "now": "Vagter og havnefolk ind i spillet",
   "steps": [
     {
       "name": "Garderobe",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Skibe og fartøjer",
-      "done": false
+      "done": true
     },
     {
       "name": "Vagter og civile",
