@@ -1,21 +1,21 @@
 {
   "title": "BLACKLINE",
-  "now": "Gør COLD ENTRY helt færdig",
+  "now": "Skibe, vagter og ansigter ind i spillet",
   "steps": [
     {
       "name": "Garderobe",
       "done": true
     },
     {
-      "name": "33 våben",
-      "done": true
-    },
-    {
-      "name": "Egne ting på havnen",
-      "done": true
-    },
-    {
       "name": "Din egen figur",
+      "done": true
+    },
+    {
+      "name": "Film i COLD ENTRY",
+      "done": true
+    },
+    {
+      "name": "Skibe og fartøjer",
       "done": false
     },
     {
@@ -23,11 +23,11 @@
       "done": false
     },
     {
-      "name": "Film i COLD ENTRY",
-      "done": true
+      "name": "Sidste 8 ansigter",
+      "done": false
     },
     {
-      "name": "Sidste 8 ansigter",
+      "name": "Indstillinger",
       "done": false
     },
     {
